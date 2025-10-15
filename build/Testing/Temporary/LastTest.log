@@ -1,0 +1,36 @@
+Start testing: Oct 15 14:55 CST
+----------------------------------------------------------
+1/1 Testing: thread_pool_test
+1/1 Test: thread_pool_test
+Command: "/home/auhnewzhong/thread_pool/build/test/thread_pool_test"
+Directory: /home/auhnewzhong/thread_pool/build/test
+"thread_pool_test" start time: Oct 15 14:55 CST
+Output:
+----------------------------------------------------------
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from ThreadPoolTest
+[ RUN      ] ThreadPoolTest.BasicFunctionality
+[       OK ] ThreadPoolTest.BasicFunctionality (0 ms)
+[ RUN      ] ThreadPoolTest.MultipleTasks
+[       OK ] ThreadPoolTest.MultipleTasks (2 ms)
+[ RUN      ] ThreadPoolTest.PauseResume
+[       OK ] ThreadPoolTest.PauseResume (120 ms)
+[ RUN      ] ThreadPoolTest.WaitForTasks
+[       OK ] ThreadPoolTest.WaitForTasks (151 ms)
+[ RUN      ] ThreadPoolTest.ThreadCount
+[       OK ] ThreadPoolTest.ThreadCount (1 ms)
+[----------] 5 tests from ThreadPoolTest (276 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (276 ms total)
+[  PASSED  ] 5 tests.
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Passed.
+"thread_pool_test" end time: Oct 15 14:55 CST
+"thread_pool_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 15 14:55 CST
